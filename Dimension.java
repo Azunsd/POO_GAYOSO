@@ -1,15 +1,14 @@
-public class demension {
+public class Dimension {
     private double alto;
     private double ancho; 
     private double profundidad;
 
-    public demension(){
+    public Dimension(){
         this.alto = 0.0; 
         this.ancho = 0.0; 
         this.profundidad = 0.0;
     }
-
-    public demension(double Alto, double Ancho, double Profundidad) {
+    public Dimension(double Alto, double Ancho, double Profundidad) {
         this.alto = Alto;
         this.ancho = Ancho; 
         this.profundidad = Profundidad;
@@ -32,4 +31,10 @@ public class demension {
    public void setProfundidad(double Profundidad) {
     this.profundidad = Profundidad;
    }
+   public double getVolumen() {
+    return alto * ancho * profundidad;
+   }
+public String toString() {
+    return "Alto:" + alto + ", Ancho:" + ancho + ", Profundidad:" + profundidad;
+}
 }
