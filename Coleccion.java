@@ -38,7 +38,7 @@ public class Coleccion {
         StringBuilder sb = new StringBuilder();
         sb.append("Figuras con capa:\n");
         for(Figura figura : listaFiguras){
-            if(figura.getSuperheroe().getCapa()){
+            if(figura.getSuperheroe().getCapa() == true){
                 sb.append(figura.toString()).append("\n");
             }
         }
@@ -55,5 +55,19 @@ public class Coleccion {
             }
         }
         return figuraMasValiosa;
+    }
+    public double getValorColeccion(){
+        double valorTotal = 0.0;
+        for(Figura figura : listaFiguras){
+            valorTotal += figura.getPrecio();
+        }
+        return valorTotal;
+    }
+    public double getVolumenColeccion(){
+        double volumenTotal = 0.0;
+        for(Figura figura : listaFiguras){
+            volumenTotal += figura.getDimension().getVolumen();
+        }
+        return volumenTotal + 200.0;
     }
 }

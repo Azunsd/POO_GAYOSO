@@ -24,6 +24,9 @@ public class Superheroe {
     public boolean getCapa(){
         return capa; 
     }
+    public void setCapa(boolean Capa) {
+        this.capa = Capa; 
+    }
     public String toString() {
         return "Nombre: " + nombre + ", Descripcion: " + descripcion + ", Capa: " + capa;
     }
